@@ -1,2 +1,2 @@
-# DEMO
+# デモページ
 https://shutterdiary.pythonanywhere.com/
